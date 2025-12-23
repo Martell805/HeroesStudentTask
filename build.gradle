@@ -1,0 +1,29 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.vovandiya'
+version = '1.0'
+
+sourceCompatibility = 17
+targetCompatibility = 17
+
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: '*.jar')
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+
+    }
+}
